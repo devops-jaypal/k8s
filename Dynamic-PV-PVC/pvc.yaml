@@ -1,9 +1,9 @@
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: mypvc
+  name: dynamic-pvc
 spec:
-  storageClassName: my-storage
+  storageClassName: local-path
   accessModes:
     - ReadWriteOnce
   resources:
